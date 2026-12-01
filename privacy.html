@@ -7,10 +7,14 @@
 <p><em>Last updated: November 30, 2026</em></p>
 <p>Personal Assistant is a personal macOS app used by its owner only.</p>
 <h2>What it accesses</h2>
-<p>With your permission, the app reads your Google Calendar list and events using the read-only scope <code>https://www.googleapis.com/auth/calendar.readonly</code>. It cannot create, change or delete events.</p>
+<p>With your permission, the app uses two Google Calendar scopes:</p>
+<ul>
+<li><code>https://www.googleapis.com/auth/calendar.readonly</code>: to read your calendar list and events and show them in the app.</li>
+<li><code>https://www.googleapis.com/auth/calendar.events</code>: to create, edit and delete events, but only when you do so yourself in the app (for example, dragging on the day view to add an event, renaming it or pressing Delete). The app never changes your calendar on its own.</li>
+</ul>
 <h2>Where data goes</h2>
 <ul>
-<li>Calendar data is fetched directly from Google to the app on your Mac and shown there.</li>
+<li>Calendar data travels directly between Google and the app on your Mac. Edits you make are sent straight to Google.</li>
 <li>A copy of upcoming events is cached on your Mac so the app opens quickly. Sign-in tokens are stored in the macOS Keychain.</li>
 <li>No calendar data is sent to any server run by the app's author, sold, or shared with third parties.</li>
 </ul>
